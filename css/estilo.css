@@ -1,0 +1,145 @@
+#header{
+    color: #535353 !important;
+}
+
+.gris{
+    color: #535353 !important;
+}
+
+.grisclarot{
+    color: #8a8a8a;
+    font-weight: 12px;
+}
+
+.grisclaro{
+    color: #8a8a8a;
+}
+
+#hero{
+    height: 500px;
+    background-color: #d4d4d4;
+}
+
+#h{
+    padding-top: 20px;
+}
+
+#hh{
+    padding-top: 60px;
+}
+
+#aboutus{
+    height: 900px;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.naranja{
+    color: #ce1212;
+}
+
+.titulo_pequeno{
+    font-weight: 10px;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.imgsilla{
+    height: 658px;
+    width: 650px;
+}
+
+.abp{
+    padding-top: 20px;
+}
+
+.margen-10-izquierda{
+    margin-left: 10px;
+}
+
+#footer{
+    height: 200px;
+    background-color: #303030;
+    color: white;
+}
+
+.pf{
+    padding-top: 40px;
+}
+
+.icon{
+    color: white;
+}
+
+.p{
+    padding-top: 30px;
+}
+
+.ppb{
+    padding-bottom: 30px;
+}
+
+.mi{
+    height: 250px;
+    width: auto;
+}
+
+.pb{
+    padding-bottom: 50px;
+}
+
+.icong{
+    font-size: 40px;
+}
+
+.contactfondo{
+    background-color: #dbdbdb;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.mt{
+     margin-top: 30px;
+}
+
+.ml{
+    margin-left: 30px;
+}
+
+.ri{
+    background-color: #ce1212;
+    border-radius: 100px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    color: white;
+}
+
+.pt{
+    margin-top: 10px;
+}
+
+.form{
+    height: 300px !important;
+    width: 1115px !important;
+}
+
+#forms{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.sombras {
+    box-shadow: #63636333 0px 2px 8px 0px;
+}
+
+.cherry-bomb-one-regular {
+    font-family: "Cherry Bomb One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
